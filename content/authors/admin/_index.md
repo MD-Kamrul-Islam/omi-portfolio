@@ -47,7 +47,7 @@ social:
   icon_pack: fas
   link: mailto:misla27@ilstu.edu
 - icon: google-scholar
-  icon_pack: fab
+  icon_pack: ai
   link: https://scholar.google.com/citations?hl=en&user=8JEWzcgAAAAJ
 - icon: linkedin
   icon_pack: fab
