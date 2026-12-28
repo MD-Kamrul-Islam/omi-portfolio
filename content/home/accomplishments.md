@@ -19,6 +19,26 @@ date_format = "Jan 2006"
 #   Begin/end multi-line descriptions with 3 quotes `"""`.
 
 [[item]]
+  organization = "George R. and Martha Means Center for Entrepreneurial Studies"
+  organization_url = "https://business.illinoisstate.edu/centers/means"
+  title = "Means Center Pre-Accelerator Funding"
+  url = ""
+  certificate_url = ""
+  date_start = "2026-11-01"
+  date_end = ""
+  description = "Awarded $5,000 to expand Gigi, an AI assistant for College of Business students, and support its campus-wide launch."
+
+[[item]]
+  organization = "Mortgage Bankers Association"
+  organization_url = "https://www.mba.org/"
+  title = "Conference Scholarship Award for Student Organization Participation"
+  url = ""
+  certificate_url = ""
+  date_start = "2026-10-01"
+  date_end = ""
+  description = "As President of Graduate Business Birds, secured $43,990 in scholarships for ten ISU graduate students to attend the MBA Annual Convention 2026."
+
+[[item]]
   organization = "College of Business, Illinois State University"
   organization_url = "https://business.illinoisstate.edu/"
   title = "Merit-Based Conference Presentation Award"
