@@ -59,7 +59,7 @@ url_source = ""
 # url_custom = [{name = "Custom Link", url = "http://example.org"}]
 
 # Digital Object Identifier (DOI)
-doi = "https://doi.org/10.5281/zenodo.25675942"
+doi = "10.5281/zenodo.25675942"
 
 # Does this page contain LaTeX math? (true/false)
 math = false
