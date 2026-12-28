@@ -22,10 +22,9 @@ bio: In a world where you can be everything, be kind.
 
 interests:
 - Consumer Behavior
-- Judgment and Decision-Making
-- Consumer Response to AI
-- Digital Platforms and Marketplaces
-- Teaching & Mentoring
+- AI-Consumer Interactions
+- Consumer Decision Making
+- Trust in and Delegation to AI Agents
 
 education:
   courses:
@@ -64,4 +63,4 @@ user_groups:
 - Researchers
 ---
 
-Consumer psychology is changing faster than the literature can track, and AI is the biggest reason why. That’s the question I keep coming back to: how does rapid technological change reshape the way people perceive and judge products? I’ve spent three years in industry watching strategy lag behind consumer reality, and that gap is what pulled me toward research. I’ve always been drawn to psychology broadly, not just in business contexts, and understanding consumer behavior is where that interest found traction. I’m looking for a PhD program in Business Administration starting Fall 2027.
+Consumer psychology is changing faster than the literature can track, and AI is the biggest reason why. That’s the question I keep coming back to: how does rapid technological change reshape the way people perceive and judge products? My current work shows that AI claims in product listings are linked to higher or lower consumer ratings, depending on the product category and price tier. I’ve spent three years in industry watching strategy lag behind consumer reality, and that gap is what pulled me toward research. I’ve always been drawn to psychology broadly, not just in business contexts, and understanding consumer behavior is where that interest found traction. I’m looking for a PhD program in Business Administration starting Fall 2027.
