@@ -36,7 +36,7 @@ date_format = "Jan 2006"
   certificate_url = ""
   date_start = "2027-05-01"
   date_end = ""
-  description = "Training in programming tools for data analysis including Python and R, with focus on data management, preparation, exploration, and cleansing applied to real-world datasets."
+  description = "Training in programming tools for data analysis including Python and R, with a focus on data management, preparation, exploration, and cleansing applied to real-world datasets."
 
 [[item]]
   organization = "Yale University (offered through Coursera)"
@@ -46,7 +46,7 @@ date_format = "Jan 2006"
   certificate_url = "https://www.coursera.org/account/accomplishments/certificate/XPHCJW8DMAMK"
   date_start = "2020-07-29"
   date_end = ""
-  description = "Learned different pychological and behavioral analysis in order to use this learning for customer behavior analysis."
+  description = "Learned different psychological and behavioral analyses to use this learning for customer behavior analysis."
 
 # [[item]]
 #  organization = "Google for Startups"
