@@ -24,7 +24,7 @@ date_format = "Jan 2006"
   location = "Normal, Illinois, United States"
   date_start = "2025-08-18"
   date_end = ""
-  description = """I support Department of Marketing across multiple sections of undergraduate marketing courses, assisting faculty with course preparation, material development, and administrative coordination.
+  description = """I support the Department of Marketing across multiple sections of undergraduate marketing courses, assisting faculty with course preparation, material development, and administrative coordination.
   
   Courses assisted:
   
