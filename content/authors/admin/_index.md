@@ -45,7 +45,10 @@ education:
 social:
 - icon: envelope
   icon_pack: fas
-  link: mailto:misla27@ilstu.edu   
+  link: mailto:misla27@ilstu.edu
+- icon: googlescholar
+  icon_pack: fab
+  link: https://scholar.google.com/citations?hl=en&user=8JEWzcgAAAAJ
 - icon: linkedin
   icon_pack: fab
   link: https://www.linkedin.com/in/md-k-islam/
