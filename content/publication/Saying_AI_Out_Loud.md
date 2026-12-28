@@ -44,7 +44,7 @@ projects = []
 tags = ["Product title", "AI product labeling", "Consumer perception", "Online consumer reviews", "E-commerce"]
 
 # Links (optional).
-url_pdf = "https://drive.google.com/file/d/1wb3Vht4Csi3xmHh8VpUo_flQypZlosWu/view?usp=drive_link"
+url_pdf = "https://www.researchgate.net/publication/418102698_Saying_AI_Out_Loud_Cross-Category_Evidence_on_How_AI-Signaling_Keywords_Shape_Post-Purchase_Consumer_Evaluations"
 url_preprint = ""
 url_code = ""
 url_dataset = "https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023"
@@ -59,7 +59,7 @@ url_source = ""
 # url_custom = [{name = "Custom Link", url = "http://example.org"}]
 
 # Digital Object Identifier (DOI)
-doi = ""
+doi = "https://doi.org/10.5281/zenodo.25675942"
 
 # Does this page contain LaTeX math? (true/false)
 math = false
