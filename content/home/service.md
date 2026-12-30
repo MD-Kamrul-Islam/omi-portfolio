@@ -17,7 +17,7 @@ date_format = "Jan 2006"
 
 [[item]]
   organization = "2026 DSI Annual Conference, San Francisco"
-  organization_url = ""
+  organization_url = "https://decisionsciences.org/conference/2026-annual-conference/2026-annual-conference-main-page/"
   title = "Session Chair"
   url = ""
   certificate_url = ""
@@ -27,17 +27,17 @@ date_format = "Jan 2006"
 
 [[item]]
   organization = "Graduate Business Birds, College of Business, Illinois State University"
-  organization_url = ""
+  organization_url = "https://www.linkedin.com/company/graduate-business-birds"
   title = "President"
   url = ""
   certificate_url = ""
   date_start = "2026-08-01"
   date_end = "2027-05-01"
-  description = "Lead the college's only graduate business student organization, giving graduate business students a platform to take part in college-wide activities, recruitment fairs, networking programs, research symposiums, and more."
+  description = "Lead the college's only graduate business student organization, giving graduate business students a platform to be more involved in college-wide activities, recruitment fairs, networking programs, research symposiums, and more."
 
 [[item]]
   organization = "DSI Annual Pedagogy Conference Organizing Committee"
-  organization_url = ""
+  organization_url = "https://decisionsciences.org/conference/2026-dsi-pedagogy-conference-2/"
   title = "Session Administrator"
   url = ""
   certificate_url = ""
@@ -47,7 +47,7 @@ date_format = "Jan 2006"
 
 [[item]]
   organization = "Illinois State University"
-  organization_url = "https://business.illinoisstate.edu/"
+  organization_url = ""
   title = "Research Team Member, Faculty-led Project"
   url = ""
   certificate_url = ""
