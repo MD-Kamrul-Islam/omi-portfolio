@@ -57,7 +57,7 @@ date_format = "Jan 2006"
   company = "Ilmiya"
   company_url = "https://ilmiya.com/"
   location = "Minnesota (Remote), United States"
-  date_start = "2024-08-01"
+  date_start = "2022-06-01"
   date_end = "2025-01-01"
   description = """Starting my journey from a Project Manager, I was promoted to Curriculum Manager and then to Marketing Team Lead. Under my tenure, we onboarded the first 14 schools onto our Muslim-focused LMS platform, establishing the foundation for the company's school acquisition pipeline.
   
